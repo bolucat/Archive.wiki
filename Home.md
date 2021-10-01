@@ -31,6 +31,8 @@
 | Igniter | [Link](https://github.com/trojan-gfw/igniter) |
 | SagerNet | [Link](https://github.com/SagerNet/SagerNet) |
 | AnXray | [Link](https://github.com/XTLS/AnXray) |
+| Netch | [Link](https://github.com/netchx/netch) |
+| SVT-android | [Link](https://github.com/xxf098/shadowsocksr-v2ray-trojan-android) |
 | Lede | [Link](https://github.com/coolsnowwolf/lede) |
 | Openwrt-Passwall | [Link](https://github.com/xiaorouji/openwrt-passwall) |
 | HelloWorld | [Link](https://github.com/fw876/helloworld) |

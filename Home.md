@@ -70,6 +70,9 @@
 | BBDown | [Link](https://github.com/nilaoda/BBDown) |
 | YouTube-dl | [Link](https://github.com/ytdl-org/youtube-dl) |
 | Bilibili-Evolved | [Link](https://github.com/the1812/Bilibili-Evolved) |
+| Subtitleedit | [Link](https://github.com/SubtitleEdit/subtitleedit) |
+| Lanzou-gui | [Link](https://github.com/rachpt/lanzou-gui) |
+| Aliyunpan | [Link](https://github.com/liupan1890/aliyunpan) |
 
 ## Tips
 Download Source Code and Binaries via [Daily Release](https://github.com/bolucat/Archive/releases)

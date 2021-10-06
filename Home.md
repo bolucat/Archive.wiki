@@ -64,6 +64,8 @@
 | Dnsproxy | [Link](https://github.com/AdguardTeam/dnsproxy) |
 | Quilkin | [Link](https://github.com/googleforgames/quilkin) |
 | Echo | [Link](https://github.com/Ehco1996/ehco) |
+| Geoip | [Link](https://github.com/Loyalsoldier/geoip) |
+| V2ray-rules-dat | [Link](https://github.com/Loyalsoldier/v2ray-rules-dat) |
 
 ## 🌈 Media Tools
 |  📄 Project   | 🔗 Link  |

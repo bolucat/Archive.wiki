@@ -77,5 +77,6 @@
 | Lanzou-gui | [Link](https://github.com/rachpt/lanzou-gui) |
 | Aliyunpan | [Link](https://github.com/liupan1890/aliyunpan) |
 | Unlock-music | [Link](https://github.com/unlock-music/unlock-music) |
+| Filebrowser | [Link](https://github.com/filebrowser/filebrowser) |
 ## 💁‍♀️ Tips
 Download Source Code and Binaries via [Daily Release](https://github.com/bolucat/Archive/releases)

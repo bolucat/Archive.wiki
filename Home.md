@@ -67,6 +67,9 @@
 | Geoip | [Link](https://github.com/Loyalsoldier/geoip) |
 | V2ray-rules-dat | [Link](https://github.com/Loyalsoldier/v2ray-rules-dat) |
 | China-ip-list | [Link](https://github.com/17mon/china_ip_list) |
+| Tinyproxy | [Link](https://github.com/tinyproxy/tinyproxy) |
+| VPNcloud | [Link](https://github.com/dswd/vpncloud) |
+| Proxychains-ng | [Link](https://github.com/rofl0r/proxychains-ng) |
 
 ## 🌈 Media Tools
 |  📄 Project   | 🔗 Link  |

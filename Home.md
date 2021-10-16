@@ -82,6 +82,7 @@
 | Aliyunpan | [Link](https://github.com/liupan1890/aliyunpan) |
 | Unlock-music | [Link](https://github.com/unlock-music/unlock-music) |
 | Filebrowser | [Link](https://github.com/filebrowser/filebrowser) |
+| Aria2 | [Link](https://github.com/aria2/aria2) |
 
 ## 💁‍♀️ Tips
 Download Source Code and Binaries via [Daily Release](https://github.com/bolucat/Archive/releases)

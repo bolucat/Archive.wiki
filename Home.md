@@ -76,6 +76,7 @@
 |  :----:  | :----:  |
 | BBDown | [Link](https://github.com/nilaoda/BBDown) |
 | YouTube-dl | [Link](https://github.com/ytdl-org/youtube-dl) |
+| Yt-dlp | [Link](https://github.com/yt-dlp/yt-dlp) |
 | Bilibili-Evolved | [Link](https://github.com/the1812/Bilibili-Evolved) |
 | Subtitleedit | [Link](https://github.com/SubtitleEdit/subtitleedit) |
 | Lanzou-gui | [Link](https://github.com/rachpt/lanzou-gui) |

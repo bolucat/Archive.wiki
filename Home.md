@@ -85,6 +85,10 @@
 | Filebrowser | [Link](https://github.com/filebrowser/filebrowser) |
 | Aria2 | [Link](https://github.com/aria2/aria2) |
 | M3u8-cli | [Link](https://github.com/nilaoda/N_m3u8DL-CLI) |
+| YesPlayMusic | [Link](https://github.com/qier222/YesPlayMusic) |
+| Vue-color-avatar | [Link](https://github.com/Codennnn/vue-color-avatar) |
+
+
 
 ## 💁‍♀️ Tips
 Download Source Code and Binaries via [Daily Release](https://github.com/bolucat/Archive/releases)

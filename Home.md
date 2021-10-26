@@ -32,7 +32,6 @@
 | ClashX | [Link](https://github.com/yichengchen/clashX) |
 | Clash-CFW | [Link](https://github.com/Fndroid/clash_for_windows_pkg) |
 | Clash-CFA | [Link](https://github.com/Kr328/ClashForAndroid) |
-| Clash-DotNet | [Link](https://github.com/ClashDotNetFramework/ClashDotNetFramework) |
 | Igniter | [Link](https://github.com/trojan-gfw/igniter) |
 | SagerNet | [Link](https://github.com/SagerNet/SagerNet) |
 | AnXray | [Link](https://github.com/XTLS/AnXray) |

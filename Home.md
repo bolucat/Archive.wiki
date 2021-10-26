@@ -60,15 +60,10 @@
 | Gost | [Link](https://github.com/ginuerzh/gost) |
 | Hysteria | [Link](https://github.com/HyNetwork/hysteria) |
 | Pingtunnel | [Link](https://github.com/esrrhs/pingtunnel) |
-| Dnsproxy | [Link](https://github.com/AdguardTeam/dnsproxy) |
-| Quilkin | [Link](https://github.com/googleforgames/quilkin) |
 | Echo | [Link](https://github.com/Ehco1996/ehco) |
 | Geoip | [Link](https://github.com/Loyalsoldier/geoip) |
 | V2ray-rules-dat | [Link](https://github.com/Loyalsoldier/v2ray-rules-dat) |
 | China-ip-list | [Link](https://github.com/17mon/china_ip_list) |
-| Tinyproxy | [Link](https://github.com/tinyproxy/tinyproxy) |
-| VPNcloud | [Link](https://github.com/dswd/vpncloud) |
-| Proxychains-ng | [Link](https://github.com/rofl0r/proxychains-ng) |
 
 ## 🌈 Media Tools
 |  📄 Project   | 🔗 Link  |
@@ -77,12 +72,10 @@
 | YouTube-dl | [Link](https://github.com/ytdl-org/youtube-dl) |
 | Yt-dlp | [Link](https://github.com/yt-dlp/yt-dlp) |
 | Bilibili-Evolved | [Link](https://github.com/the1812/Bilibili-Evolved) |
-| Subtitleedit | [Link](https://github.com/SubtitleEdit/subtitleedit) |
 | Lanzou-gui | [Link](https://github.com/rachpt/lanzou-gui) |
 | Aliyunpan | [Link](https://github.com/liupan1890/aliyunpan) |
 | Unlock-music | [Link](https://github.com/unlock-music/unlock-music) |
 | Filebrowser | [Link](https://github.com/filebrowser/filebrowser) |
-| Aria2 | [Link](https://github.com/aria2/aria2) |
 | M3u8-cli | [Link](https://github.com/nilaoda/N_m3u8DL-CLI) |
 | YesPlayMusic | [Link](https://github.com/qier222/YesPlayMusic) |
 | Vue-color-avatar | [Link](https://github.com/Codennnn/vue-color-avatar) |

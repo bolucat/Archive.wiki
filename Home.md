@@ -32,6 +32,7 @@
 | ClashX | [Link](https://github.com/yichengchen/clashX) |
 | Clash-CFW | [Link](https://github.com/Fndroid/clash_for_windows_pkg) |
 | Clash-CFA | [Link](https://github.com/Kr328/ClashForAndroid) |
+| Clah-Verge | [Link](https://github.com/zzzgydi/clash-verge) |
 | Igniter | [Link](https://github.com/trojan-gfw/igniter) |
 | SagerNet | [Link](https://github.com/SagerNet/SagerNet) |
 | AnXray | [Link](https://github.com/XTLS/AnXray) |
@@ -64,6 +65,7 @@
 | Geoip | [Link](https://github.com/Loyalsoldier/geoip) |
 | V2ray-rules-dat | [Link](https://github.com/Loyalsoldier/v2ray-rules-dat) |
 | China-ip-list | [Link](https://github.com/17mon/china_ip_list) |
+| IP-Scanner | [Link](https://github.com/ip-scanner/cloudflare) |
 
 ## 🌈 Media Tools
 |  📄 Project   | 🔗 Link  |

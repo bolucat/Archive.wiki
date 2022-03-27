@@ -35,7 +35,6 @@
 | Clah-Verge | [Link](https://github.com/zzzgydi/clash-verge) |
 | Igniter | [Link](https://github.com/trojan-gfw/igniter) |
 | SagerNet | [Link](https://github.com/SagerNet/SagerNet) |
-| AnXray | [Link](https://github.com/XTLS/AnXray) |
 | Netch | [Link](https://github.com/netchx/netch) |
 | SVT-android | [Link](https://github.com/xxf098/shadowsocksr-v2ray-trojan-android) |
 

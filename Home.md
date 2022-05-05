@@ -80,6 +80,7 @@
 | M3u8-cli | [Link](https://github.com/nilaoda/N_m3u8DL-CLI) |
 | YesPlayMusic | [Link](https://github.com/qier222/YesPlayMusic) |
 | Vue-color-avatar | [Link](https://github.com/Codennnn/vue-color-avatar) |
+| OnlyFans | [Link](https://github.com/DIGITALCRIMINALS/OnlyFans) |
 
 
 

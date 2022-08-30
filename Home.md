@@ -15,6 +15,7 @@
 | Naiveproxy | [Link](https://github.com/klzgrad/naiveproxy) |
 | Brook | [Link](https://github.com/txthinking/brook) |
 | Clash | [Link](https://github.com/Dreamacro/clash) |
+| Shadow-tls | [Link](https://github.com/ihciah/shadow-tls) |
 
 ## 🌈 GFW Client Projects
 

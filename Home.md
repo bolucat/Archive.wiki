@@ -16,6 +16,7 @@
 | Brook | [Link](https://github.com/txthinking/brook) |
 | Clash | [Link](https://github.com/Dreamacro/clash) |
 | Shadow-tls | [Link](https://github.com/ihciah/shadow-tls) |
+| Sing-box | [Link](https://github.com/SagerNet/sing-box) |
 
 ## 🌈 GFW Client Projects
 

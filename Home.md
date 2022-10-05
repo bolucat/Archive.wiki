@@ -17,6 +17,7 @@
 | Clash | [Link](https://github.com/Dreamacro/clash) |
 | Shadow-tls | [Link](https://github.com/ihciah/shadow-tls) |
 | Sing-box | [Link](https://github.com/SagerNet/sing-box) |
+| Mieru | [Link](https://github.com/enfein/mieru) |
 
 ## 🌈 GFW Client Projects
 

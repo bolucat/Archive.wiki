@@ -41,6 +41,7 @@
 | SagerNet | [Link](https://github.com/SagerNet/SagerNet) |
 | Netch | [Link](https://github.com/netchx/netch) |
 | SVT-android | [Link](https://github.com/xxf098/shadowsocksr-v2ray-trojan-android) |
+| Nekoray | [Link](https://github.com/MatsuriDayo/nekoray) |
 
 ## 🌈 Openwrt Projects
 

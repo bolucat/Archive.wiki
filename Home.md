@@ -82,7 +82,7 @@
 | Bilibili-Evolved | [Link](https://github.com/the1812/Bilibili-Evolved) |
 | Lanzou-gui | [Link](https://github.com/rachpt/lanzou-gui) |
 | Aliyunpan | [Link](https://github.com/liupan1890/aliyunpan) |
-| Unlock-music | [Link](https://github.com/unlock-music/unlock-music) |
+| Unlock-music | [Link](https://git.unlock-music.dev/um/web) |
 | Filebrowser | [Link](https://github.com/filebrowser/filebrowser) |
 | M3u8-cli | [Link](https://github.com/nilaoda/N_m3u8DL-CLI) |
 | YesPlayMusic | [Link](https://github.com/qier222/YesPlayMusic) |

@@ -15,6 +15,7 @@
 | Naiveproxy | [Link](https://github.com/klzgrad/naiveproxy) |
 | Brook | [Link](https://github.com/txthinking/brook) |
 | Clash | [Link](https://github.com/Dreamacro/clash) |
+| Clash.Meta | [Link](https://github.com/MetaCubeX/Clash.Meta) |
 | Shadow-tls | [Link](https://github.com/ihciah/shadow-tls) |
 | Sing-box | [Link](https://github.com/SagerNet/sing-box) |
 | Mieru | [Link](https://github.com/enfein/mieru) |
@@ -43,6 +44,7 @@
 | Netch | [Link](https://github.com/netchx/netch) |
 | SVT-android | [Link](https://github.com/xxf098/shadowsocksr-v2ray-trojan-android) |
 | Nekoray | [Link](https://github.com/MatsuriDayo/nekoray) |
+| NekoBoxForAndroid | [Link](https://github.com/MatsuriDayo/NekoBoxForAndroid) |
 
 ## 🌈 Openwrt Projects
 

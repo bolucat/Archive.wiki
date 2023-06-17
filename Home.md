@@ -52,6 +52,7 @@
 |  :----:  | :----:  |
 | Lede | [Link](https://github.com/coolsnowwolf/lede) |
 | Openwrt-Passwall | [Link](https://github.com/xiaorouji/openwrt-passwall) |
+| Openwrt-Passwall2 | [Link](https://github.com/xiaorouji/openwrt-passwall2) |
 | HelloWorld | [Link](https://github.com/fw876/helloworld) |
 | Openwrt-Packages | [Link](https://github.com/kenzok8/openwrt-packages) |
 | Small | [Link](https://github.com/kenzok8/small) |

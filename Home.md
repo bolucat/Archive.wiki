@@ -19,6 +19,7 @@
 | Shadow-tls | [Link](https://github.com/ihciah/shadow-tls) |
 | Sing-box | [Link](https://github.com/SagerNet/sing-box) |
 | Mieru | [Link](https://github.com/enfein/mieru) |
+| Socratex | [Link](https://github.com/Leask/socratex) |
 
 ## 🌈 GFW Client Projects
 

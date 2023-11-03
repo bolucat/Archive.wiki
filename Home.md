@@ -14,8 +14,8 @@
 | Shadowsocks-rust | [Link](https://github.com/shadowsocks/shadowsocks-rust) |
 | Naiveproxy | [Link](https://github.com/klzgrad/naiveproxy) |
 | Brook | [Link](https://github.com/txthinking/brook) |
-| Clash | [Link](https://github.com/Dreamacro/clash) |
-| Clash.Meta | [Link](https://github.com/MetaCubeX/Clash.Meta) |
+| Clash | [Link](https://web.archive.org/web/20231102134434/https://github.com/Dreamacro/clash) |
+| Clash.Meta | [Link](https://github.com/MetaCubeX/Clash.Meta/tree/Alpha) |
 | Shadow-tls | [Link](https://github.com/ihciah/shadow-tls) |
 | Sing-box | [Link](https://github.com/SagerNet/sing-box) |
 | Mieru | [Link](https://github.com/enfein/mieru) |
@@ -35,9 +35,10 @@
 | Qv2ray | [Link](https://github.com/Qv2ray/Qv2ray) |
 | Shadowsocks-NET/Qv2ray | [Link](https://github.com/Shadowsocks-NET/Qv2ray) |
 | ClashX | [Link](https://github.com/yichengchen/clashX) |
-| Clash-CFW | [Link](https://github.com/Fndroid/clash_for_windows_pkg) |
-| Clash-CFA | [Link](https://github.com/Kr328/ClashForAndroid) |
-| Clah-Verge | [Link](https://github.com/zzzgydi/clash-verge) |
+| Clash-CFW | [Link](https://web.archive.org/web/20231030023332/https://github.com/Fndroid/clash_for_windows_pkg) |
+| Clash-CFA | [Link](https://web.archive.org/web/20231103071433/https://github.com/Kr328/ClashForAndroid) |
+| Clash-Meta-Android | [Link](https://github.com/MetaCubeX/ClashMetaForAndroid/tree/main) |
+| Clah-Verge | [Link](https://github.com/zzzgydi/clash-verge/tree/main) |
 | ClashN | [Link](https://github.com/2dust/clashN) |
 | Igniter | [Link](https://github.com/trojan-gfw/igniter) |
 | SagerNet | [Link](https://github.com/SagerNet/SagerNet) |
@@ -54,7 +55,7 @@
 | Lede | [Link](https://github.com/coolsnowwolf/lede) |
 | Openwrt-Passwall | [Link](https://github.com/xiaorouji/openwrt-passwall) |
 | Openwrt-Passwall2 | [Link](https://github.com/xiaorouji/openwrt-passwall2) |
-| HelloWorld | [Link](https://github.com/fw876/helloworld) |
+| HelloWorld | [Link](http://web.archive.org/web/20230924141408/https://github.com/fw876/helloworld) |
 | Openwrt-Packages | [Link](https://github.com/kenzok8/openwrt-packages) |
 | Small | [Link](https://github.com/kenzok8/small) |
 

@@ -34,7 +34,7 @@
 | V2rayA | [Link](https://github.com/v2rayA/v2rayA) |
 | Qv2ray | [Link](https://github.com/Qv2ray/Qv2ray) |
 | Shadowsocks-NET/Qv2ray | [Link](https://github.com/Shadowsocks-NET/Qv2ray) |
-| ClashX | [Link](https://github.com/yichengchen/clashX) |
+| ClashX | [Link](https://web.archive.org/web/20231103085620/https://github.com/yichengchen/clashX) |
 | Clash-CFW | [Link](https://web.archive.org/web/20231030023332/https://github.com/Fndroid/clash_for_windows_pkg) |
 | Clash-CFA | [Link](https://web.archive.org/web/20231103071433/https://github.com/Kr328/ClashForAndroid) |
 | Clash-Meta-Android | [Link](https://github.com/MetaCubeX/ClashMetaForAndroid/tree/main) |

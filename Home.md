@@ -76,7 +76,7 @@
 | V2ray-rules-dat | [Link](https://github.com/Loyalsoldier/v2ray-rules-dat) |
 | China-ip-list | [Link](https://github.com/17mon/china_ip_list) |
 | IP-Scanner | [Link](https://github.com/ip-scanner/cloudflare) |
-| Tuic | [Link](https://github.com/EAimTY/tuic) |
+| Tuic | [Link](http://web.archive.org/web/20230618044337/https://github.com/EAimTY/tuic) |
 
 ## 🌈 Media Tools
 |  📄 Project   | 🔗 Link  |

@@ -58,6 +58,7 @@
 | HelloWorld | [Link](http://web.archive.org/web/20230924141408/https://github.com/fw876/helloworld) |
 | Openwrt-Packages | [Link](https://github.com/kenzok8/openwrt-packages) |
 | Small | [Link](https://github.com/kenzok8/small) |
+| OpenClash | [Link](https://github.com/vernesong/OpenClash) |
 
 ## 🌈 Network Tools
 

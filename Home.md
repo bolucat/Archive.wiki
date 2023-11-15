@@ -16,6 +16,7 @@
 | Brook | [Link](https://github.com/txthinking/brook) |
 | Clash | [Link](https://web.archive.org/web/20231102134434/https://github.com/Dreamacro/clash) |
 | Clash.Meta | [Link](https://github.com/MetaCubeX/Clash.Meta/tree/Alpha) |
+| Clash-Rev | [Link](https://github.com/MerlinKodo/clash-rev) |
 | Shadow-tls | [Link](https://github.com/ihciah/shadow-tls) |
 | Sing-box | [Link](https://github.com/SagerNet/sing-box) |
 | Mieru | [Link](https://github.com/enfein/mieru) |

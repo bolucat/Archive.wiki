@@ -40,6 +40,7 @@
 | Clash-CFA | [Link](https://web.archive.org/web/20231103071433/https://github.com/Kr328/ClashForAndroid) |
 | Clash-Meta-Android | [Link](https://github.com/MetaCubeX/ClashMetaForAndroid/tree/main) |
 | Clah-Verge | [Link](https://github.com/zzzgydi/clash-verge/tree/main) |
+| Clash-Nyanpasu | [Link](https://github.com/keiko233/clash-nyanpasu) |
 | ClashN | [Link](https://github.com/2dust/clashN) |
 | Igniter | [Link](https://github.com/trojan-gfw/igniter) |
 | SagerNet | [Link](https://github.com/SagerNet/SagerNet) |

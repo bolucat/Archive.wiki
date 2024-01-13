@@ -83,6 +83,7 @@
 | IP-Scanner | [Link](https://github.com/ip-scanner/cloudflare) |
 | Tuic | [Link](https://web.archive.org/web/20230618044337/https://github.com/EAimTY/tuic) |
 | Yass | [Link](https://github.com/Chilledheart/yass) |
+| Juicity | [Link](https://github.com/juicity/juicity) |
 
 ## 🌈 Media Tools
 |  📄 Project   | 🔗 Link  |

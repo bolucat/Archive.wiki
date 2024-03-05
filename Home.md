@@ -100,7 +100,8 @@
 | YesPlayMusic | [Link](https://github.com/qier222/YesPlayMusic) |
 | Vue-color-avatar | [Link](https://github.com/Codennnn/vue-color-avatar) |
 | OnlyFans | [Link](https://github.com/DIGITALCRIMINALS/OnlyFans) |
-| Yuzu | [Link](https://github.com/yuzu-emu/yuzu) |
+| Yuzu | [Link](https://web.archive.org/web/20240229123637/https://github.com/yuzu-emu/yuzu) |
+| Ryujinx | [Link](https://github.com/Ryujinx/Ryujinx) |
 
 ## 💁‍♀️ Tips
 Download Source Code and Binaries via [Daily Release](https://github.com/bolucat/Archive/releases)

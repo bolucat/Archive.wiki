@@ -102,7 +102,7 @@
 | OnlyFans | [Link](https://github.com/DIGITALCRIMINALS/OnlyFans) |
 | Yuzu | [Link](https://web.archive.org/web/20240229123637/https://github.com/yuzu-emu/yuzu) |
 | Ryujinx | [Link](https://github.com/Ryujinx/Ryujinx) |
-| Suyu | [Link](https://gitlab.com/suyu-emu/suyu) |
+| Suyu | [Link](https://git.suyu.dev/suyu/suyu) |
 
 ## 💁‍♀️ Tips
 Download Source Code and Binaries via [Daily Release](https://github.com/bolucat/Archive/releases)

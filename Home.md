@@ -84,6 +84,7 @@
 | Tuic | [Link](https://web.archive.org/web/20230618044337/https://github.com/EAimTY/tuic) |
 | Yass | [Link](https://github.com/Chilledheart/yass) |
 | Juicity | [Link](https://github.com/juicity/juicity) |
+| Nodepass | [Link](https://github.com/yosebyte/nodepass) |
 
 ## 🌈 Media Tools
 |  📄 Project   | 🔗 Link  |

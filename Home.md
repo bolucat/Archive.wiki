@@ -90,6 +90,7 @@
 |  📄 Project   | 🔗 Link  |
 |  :----:  | :----:  |
 | BBDown | [Link](https://github.com/nilaoda/BBDown) |
+| Downkyicore | [Link](https://github.com/yaobiao131/downkyicore) |
 | YouTube-dl | [Link](https://github.com/ytdl-org/youtube-dl) |
 | Yt-dlp | [Link](https://github.com/yt-dlp/yt-dlp) |
 | Bilibili-Evolved | [Link](https://github.com/the1812/Bilibili-Evolved) |

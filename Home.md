@@ -22,6 +22,8 @@
 | Sing-box | [Link](https://github.com/SagerNet/sing-box) |
 | Mieru | [Link](https://github.com/enfein/mieru) |
 | Socratex | [Link](https://github.com/Leask/socratex) |
+| Shoes | [Link](https://github.com/cfal/shoes) |
+| Itsusinn/tuic | [Link](https://github.com/Itsusinn/tuic) |
 
 ## 🌈 GFW Client Projects
 
